@@ -1,0 +1,23 @@
+{
+  "name": "yusuph.dev bot",
+  "description": "Fresh WhatsApp bot starter for yusuph.dev",
+  "repository": "",
+  "logo": "",
+  "keywords": ["node", "whatsapp", "baileys"],
+  "env": {
+    "OWNER_NUMBER": {
+      "description": "Owner number in international format, e.g. 255700000000"
+    },
+    "PHONE_NUMBER": {
+      "description": "Phone number used for pairing code"
+    },
+    "PREFIX": {
+      "description": "Command prefix",
+      "value": "."
+    },
+    "BOT_NAME": {
+      "description": "Bot display name",
+      "value": "yusuph.dev"
+    }
+  }
+}
